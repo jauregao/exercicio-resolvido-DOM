@@ -1,0 +1,11 @@
+.em-linha {
+  display: flex;
+}
+
+#task-input {
+  outline: red;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
